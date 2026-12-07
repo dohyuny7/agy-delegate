@@ -1,0 +1,6 @@
+# Working notes: kept on this machine, not published
+docs/
+handoff-*.md
+.superpowers/
+
+__pycache__/

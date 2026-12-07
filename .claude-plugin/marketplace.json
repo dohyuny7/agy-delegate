@@ -1,0 +1,13 @@
+{
+  "name": "agy-delegate",
+  "owner": {
+    "name": "dohyuny7"
+  },
+  "plugins": [
+    {
+      "name": "agy-delegate",
+      "source": "./",
+      "description": "Delegate whole tasks from Claude Code to Google's agy CLI."
+    }
+  ]
+}
